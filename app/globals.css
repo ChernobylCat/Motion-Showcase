@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050505;
+  --foreground: #F2F0E9;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden; /* Prevent horizontal scroll from massive text */
+  cursor: none; /* Hide default cursor for custom one */
+}
+
+/* Custom Scrollbar for Chrome/Safari/Brave */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #CCFF00;
+}
